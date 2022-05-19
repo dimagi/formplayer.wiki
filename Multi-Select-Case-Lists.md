@@ -59,14 +59,7 @@ Note that at this point WebApps is not required to send the ‘selected_values[]
 
 ### Selected Cases Instance
 
-Formplayer makes the selected cases available in the form using a [selected_cases data instance](https://github.com/dimagi/commcare-core/wiki/Virtual-Data-Instances#selected-cases-instance) with following xml structure - 
-
-````
-<results id="selected_cases">
-    <value>case_id_1</value>
-    <value>case_id_2</value>
-</results>
-````
+Formplayer makes the selected cases available in the form using a [selected cases data instance](https://github.com/dimagi/commcare-core/wiki/Virtual-Data-Instances#selected-cases-instance) 
 
 The data in this instance can be referenced inside form using an XPath expression like `instance(‘selected_cases’)/results/value[0]`
 
