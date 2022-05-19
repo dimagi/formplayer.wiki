@@ -59,9 +59,7 @@ Note that at this point WebApps is not required to send the ‘selected_values[]
 
 ### Selected Cases Instance
 
-Formplayer makes the selected cases available in the form using a [selected cases data instance](https://github.com/dimagi/commcare-core/wiki/Virtual-Data-Instances#selected-cases-instance) 
-
-The data in this instance can be referenced inside form using an XPath expression like `instance(‘selected_cases’)/results/value[0]`
+Formplayer makes the selected cases available in the form using a [selected cases data instance](https://github.com/dimagi/commcare-core/wiki/Virtual-Data-Instances#selected-cases-instance).The data in this instance can be referenced inside form using an XPath expression like `instance(‘selected_cases’)/results/value[0]`
 
 
 ### Persistance Layer
