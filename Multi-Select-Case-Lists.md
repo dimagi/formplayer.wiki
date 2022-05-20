@@ -2,7 +2,7 @@
 
 Multi-Select case lists are case lists that allows user to choose multiple cases on the case list at once. This document outlines the fundamentals for someone looking to dive into implementation details for these case lists. 
 
-### Suite Definition
+### Instance Datum
 
 
 Multi-Select case lists are backed by a special kind of datum called 'instance-datum'. These datums are specified under `entry` definitions like a normal 'datum'. An example of such datum is - 
@@ -22,7 +22,6 @@ Multi-Select case lists are backed by a special kind of datum called 'instance-d
 This is exactly similar as a single select datum type though might implement additional attributes like `max-select-value` that indicates the max number of selections allowed on the case list. 
 
 Instance datum lives as [MultiSelectEntityDatum](https://github.com/dimagi/commcare-core/blob/multiSelectList/src/main/java/org/commcare/suite/model/MultiSelectEntityDatum.java) inside commcare-core and is parsed by [SessionDatumParser](https://github.com/dimagi/commcare-core/blob/multiSelectList/src/main/java/org/commcare/xml/SessionDatumParser.java#L79)
-
 
 
 ### HTTP Lifecycle b/w Web Apps and Formplayer
